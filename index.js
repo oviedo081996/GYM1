@@ -50,7 +50,7 @@ form.addEventListener('submit', async (e) => {
 
   // 11. Si no hay errores, intenta enviar los datos al servidor
   try {
-    const res = await fetch('http://localhost:3000/contact', {
+    const res = await fetch('https://gym2-aknz.onrender.com/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ nombre, email, mensaje }),
@@ -73,7 +73,7 @@ form.addEventListener('submit', async (e) => {
 const reservaForm = document.getElementById('reservaForm'); // 1. Obtiene el formulario de reservas
 const errorMensaje = document.getElementById('reserva-error'); // 2. Obtiene el elemento del mensaje de error para reservas
 
-// 3. Escucha el evento 'submit' (envío) del formulario de reservas
+// 3. Escucha el evento 'submit' (envío) del formulario de reserva
 reservaForm?.addEventListener('submit', async (e) => {
   e.preventDefault();
 
@@ -152,7 +152,7 @@ reservaForm?.addEventListener('submit', async (e) => {
 
   // 14. Intenta enviar los datos de la reserva al servidor
   try {
-    const res = await fetch('http://localhost:3000/reserva', {
+    const res = await fetch('https://gym2-aknz.onrender.com/reserva', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(reservaData),
